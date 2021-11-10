@@ -12,7 +12,7 @@ is entered.
 *[INSERT A LINK TO YOUR GITHUB CODE HERE]*     
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME AND EMAIL ADDRESS]*
-![Zuul Starting Rooms](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
+![Email address](https://github.com/BNU-550/asp-razor-currencyconverter-hakeel-khan/blob/master/images/email.jpg)
 
 ## Task 2 (4 marks)
 
