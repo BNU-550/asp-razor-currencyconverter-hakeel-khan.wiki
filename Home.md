@@ -12,7 +12,7 @@ is entered.
 *[INSERT A LINK TO YOUR GITHUB CODE HERE]*     
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME AND EMAIL ADDRESS]*
-(https://github.com/BNU-550/asp-razor-currencyconverter-hakeel-khan/blob/master/images/email.jpg)
+(https://github.com/BNU-550/asp-razor-currencyconverter-hakeel-khan/blob/master/images/email.png?raw=true)
 
 ## Task 2 (4 marks)
 
