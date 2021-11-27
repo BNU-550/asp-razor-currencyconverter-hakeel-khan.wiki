@@ -58,7 +58,6 @@ Models: Model applies logic to the data. The objects of the model represents and
 
 Views: Views is the way the model is being presented at. It also pulls the data from the model and displays it. 
 
-
 Controllers: Controllers has the authority to control the flow of the application when it is executed. So it passes queries from the user to the model. 
 
 b) Where should your business logic predominantly reside (Models, Views, or Controllers)?
@@ -66,7 +65,8 @@ it should reside in the model.
 
 c) Can you use C# code in your Views? (yes/no – and then explain)
 
+Yes you can, you can go on the folder section and add a new item and from there you can add it. You can add  your c# code there and do all the editing. The c# is used to write for the server-side in the razor view.
 
 d) Explain the MVVM design pattern used by Razor Pages
 
-[INSERT ANSWERS HERE]
+MVVM is a Ui pattern which is used in mobile apps and in some client-side frameworks. It is applied to applications where the model and the presentation share the same layer. 
