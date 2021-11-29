@@ -80,21 +80,24 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+The benefits of the EF is much easier to use as the code is auto generated so it saves a lot of time for the programmer to add code, compared to direct database querying the modelling for that is limited and it only has a single data source.
 
 ## Question 6 (6 marks)
 
 Research the following concepts and explain in your own words what they are and how they differ from each other 
 - Database First
+With a database the EF makes the data model which has properties and classes and with this it links to the database objects for example, the columns and tables. With this the information is stored in a .edmx file which is a XML file. So its different from model first and model first as it gives a alternative approach towards the Entity Data Model. It is suitable for large applications. 
+
 - Model First
+With the model first its almost as a reverse for database first as if you don't have a database you can make a  model in a .edmx file with EF, once the model is finished the EF can create a data definition language statements to create a database. So it allows you to create entities etc, and create a database from your model. 
+
 - Code First
+With the code first it can work either way so you can have a database or not, same goes with the Entity Framework you don't have to use the .edmx file or the designer. Without the database you can still code your classes and properties which links to the table and columns but if you do have a database the EF does the job for you. With the code first it is suitable for small programs. 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
-
-[INSERT ANSWER HERE]
 
 ## Question 7 (2 mark): 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+Adding a model also scaffolding a folder. 
