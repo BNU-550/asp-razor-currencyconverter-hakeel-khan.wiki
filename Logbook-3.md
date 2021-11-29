@@ -3,7 +3,7 @@
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
-[INSERT ANSWER HERE]
+It saves a lot of time as it allows you to add code which interacts with the data models. 
 
 ## Task 2 (8 marks) – Showing Related Data
 
@@ -18,6 +18,8 @@ their enrolled course details on the one page/view
 ## Task 3 (4 marks) Overposting
 
 Explain what over posting is and how to protect against it.
+
+Over posting is known as a attack on websites and it has some sort of involvement with model-binding to a request. To protect is the Bind attribute is a way to to protect against over-posting. What bind attribute does it tells you the exact properties of a model and what it should include and what it shouldn't include. 
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
