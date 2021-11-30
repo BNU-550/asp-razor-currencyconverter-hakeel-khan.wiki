@@ -14,12 +14,15 @@ Provide suitable evidence in the form of screenshots that you have:
 3. Scaffolded the model 
 4. Added your 3 favourite movies
 
-Screenshot your code and working UI where appropriate
+![Razor Pages](https://github.com/BNU-550/asp-razor-movies-hakeel-khan/blob/master/Images/Movies%20images.jpg)
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![Model](https://github.com/BNU-550/asp-razor-movies-hakeel-khan/blob/master/Images/Model-Scaffolded.jpg)
 
- 
+![Scaffolding](https://github.com/BNU-550/asp-razor-movies-hakeel-khan/blob/master/Images/Scaffolded%20Folders%202.jpg)
+
+https://github.com/BNU-550/asp-razor-movies-hakeel-khan
+
+
 ## Task 2 MVC Movies (8 Marks)
 
 Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
@@ -33,10 +36,15 @@ Provide suitable evidence in the form of screenshots that you have:
 3. Scaffolded a model
 4. Added your three favourite movies
 
-Screenshot your code and working UI where appropriate
+![MVC Pages](https://github.com/BNU-550/asp-mvc-movies-hakeel-khan/blob/master/Images/Created%20an%20MVC%20app.jpg)
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![Model](https://github.com/BNU-550/asp-mvc-movies-hakeel-khan/blob/master/Images/Models.jpg)
+
+![Scaffolding](https://github.com/BNU-550/asp-mvc-movies-hakeel-khan/blob/master/Images/Scaffolding.jpg)
+
+![MVC 3 Pages](https://github.com/BNU-550/asp-mvc-movies-hakeel-khan/blob/master/Images/3%20movies%20including%20name.jpg)
+
+https://github.com/BNU-550/asp-mvc-movies-hakeel-khan
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
@@ -50,12 +58,19 @@ Provide suitable evidence in the form of screenshots that you have:
 7. Scaffolded the model 
 8. Initialised a database and seeded the database
 
-Use test data where the first five student names are people you know.
+![Razor Pages](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/MainPage.jpg)
 
-Screenshot your code and working UI where appropriate
+![Razor Pages](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Index%20page.jpg)
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![Model](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Model.jpg)
+
+![Scaffolding](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Scaffolding.jpg)
+
+![Razor 3 Pages](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Names%20.jpg)
+
+![Razor Migrations](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Migrations%20DB.jpg)
+
+https://github.com/BNU-550/asp-razor-contoso-hakeel-khan
 
 ## Task 4 MVC Contoso (10 marks)
 
@@ -71,10 +86,20 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Use test data where the first five student names are people you know.
 
-Screenshot your code and working UI where appropriate
+![MVC Pages](https://github.com/BNU-550/asp-mvc-contoso-hakeel-khan/blob/master/Images/Main%20Page.jpg)
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![MVC Pages](https://github.com/BNU-550/asp-mvc-contoso-hakeel-khan/blob/master/Images/Index%20Page.jpg)
+
+![Model](https://github.com/BNU-550/asp-mvc-contoso-hakeel-khan/blob/master/Images/Model.jpg)
+
+![Scaffolding](https://github.com/BNU-550/asp-mvc-contoso-hakeel-khan/blob/master/Images/Scaffolding.jpg)
+
+![MVC 3 Pages](https://github.com/BNU-550/asp-mvc-contoso-hakeel-khan/blob/master/Images/Adding%20names.jpg)
+
+![MVC Migrations](https://github.com/BNU-550/asp-mvc-contoso-hakeel-khan/blob/master/Images/Db%20initialiser%20.jpg)
+
+https://github.com/BNU-550/asp-mvc-contoso-hakeel-khan
+
 
 ## Question 5 (1 mark)
 
