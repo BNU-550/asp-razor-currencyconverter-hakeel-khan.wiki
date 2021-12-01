@@ -34,7 +34,7 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-![Razor detail Pages](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Logbook%203%20-%20Index%20Page.jpg)
+![Razor detail Pages](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Students.jpg)
 ![Razor searching](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Logbook%203%20-%20Searching.jpg)
 ![Razor filter](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Logbook%203%20-%20Filter.jpg)
 
