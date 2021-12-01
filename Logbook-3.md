@@ -12,8 +12,10 @@ It saves a lot of time as it allows you to add code which interacts with the dat
 
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
+![Razor detail Pages](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Logbook%203%20-%20Index%20Page.jpg)
+![Razor detail Pages](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Logbook%203%20-%20Details%20.jpg)
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+https://github.com/BNU-550/asp-razor-contoso-hakeel-khan
 
 ## Task 3 (4 marks) Overposting
 
@@ -32,4 +34,8 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+![Razor detail Pages](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Logbook%203%20-%20Index%20Page.jpg)
+![Razor searching](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Logbook%203%20-%20Searching.jpg)
+![Razor filter](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Logbook%203%20-%20Filter.jpg)
+
+https://github.com/BNU-550/asp-razor-contoso-hakeel-khan
