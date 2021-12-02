@@ -19,6 +19,8 @@ Migrations:
 
 ![Razor database](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Dropping%20database%20logbook%205.jpg)
 
+![Razor database](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Database%20fail%20.jpg)
+
 Complex data model:
 -	Demonstrate the addition of data annotations on the model
 -	Show that times are no longer visible on the Student listings for “Enrollment date”
