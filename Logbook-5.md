@@ -14,6 +14,11 @@ Migrations:
 -	Initial migration successfully created
 -	Remove the EnsureCreated() option and show that the app still runs successfully
 
+![Razor migrations Pages](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Migrations%20DB.jpg)
+![Razor model](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Model.jpg)
+
+![Razor database](https://github.com/BNU-550/asp-razor-contoso-hakeel-khan/blob/master/Images/Dropping%20database%20logbook%205.jpg)
+
 Complex data model:
 -	Demonstrate the addition of data annotations on the model
 -	Show that times are no longer visible on the Student listings for “Enrollment date”
